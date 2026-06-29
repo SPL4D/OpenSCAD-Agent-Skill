@@ -1,0 +1,21 @@
+.DS_Store
+*.log
+
+# OpenSCAD render/export artifacts.
+*.stl
+*.3mf
+*.amf
+*.off
+*.csg
+*.dxf
+*.svg
+*.png
+
+# Keep source and docs, skip generated binary export folders by default.
+**/exports/*
+!**/exports/.gitkeep
+
+# Local scratch files.
+.cache/
+tmp/
+temp/
